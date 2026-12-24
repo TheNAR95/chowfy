@@ -36,6 +36,7 @@
 ### 📊 Playback Times and Statistics
 * **Total Playback Time:** Shows the total time you've spent listening to music on the page.
 * **Statistics by Song:** Tracks and displays the cumulative playback time for each song in your library.
+* **Yearly Wrapped:** A Spotify-Wrapped-style recap of the current year (and any past year with saved data), built from your recorded plays: top songs and artists, busiest month, favorite day and time, longest streak, and a shareable summary.
 
 ### 🌐 Languages 
 * **English** and **Spanish** are currently available.
